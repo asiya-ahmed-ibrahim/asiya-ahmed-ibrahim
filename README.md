@@ -46,7 +46,7 @@ Full-stack application for managing organ donation requests
 ## 📫 Get In Touch
 
 - 📧 **GitHub:** [@asiya-ahmed-ibrahim](https://github.com/asiya-ahmed-ibrahim)
-- 💼 **Portfolio:** [Visit My Portfolio](https://github.com/asiya-ahmed-ibrahim/Portfolio)
+- 💼 **Portfolio:** [Visit My Portfolio](https://asiya-ahmed-ibrahim.github.io/Portfolio/)
 
 ## ⭐ Support My Work
 
