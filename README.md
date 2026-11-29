@@ -4,36 +4,47 @@ Welcome to my GitHub! I'm a passionate developer building web applications and l
 
 ## 🚀 About Me
 
-- 💻 Full-stack developer with expertise in **JavaScript, HTML, CSS**
+- 💻 Full-stack developer with expertise in **JavaScript, HTML, CSS, and TypeScript**
 - 🎯 Focused on creating responsive, user-friendly web applications
 - 📚 Always learning and exploring new web development technologies
 - 🌟 Interested in building practical projects that solve real problems
+- 🔐 Recently developing security middleware for AI agents in the Solana ecosystem
 
 ## 🛠️ Tech Stack
 
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat&logo=html5&logoColor=white)
 ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat&logo=css3&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat&logo=typescript&logoColor=white)
 ![React](https://img.shields.io/badge/React-61DAFB?style=flat&logo=react&logoColor=black)
 ![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat&logo=node.js&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white)
 
 ## 📂 Featured Projects
 
-### 🤖 [ChatGPT Clone](https://github.com/asiya-ahmed-ibrahim/chatGpt-colne-project)
+### 🤖 [AgentGuard](https://github.com/asiya-ahmed-ibrahim/agentguard)
+Security middleware for AI agents in Solana
+
+### 🛡️ [ChatGPT Clone](https://github.com/asiya-ahmed-ibrahim/chatGpt-colne-project)
 Full-stack chatbot with AI responses, database persistence, and programming-focused assistant
 
 ### 🎬 [Netflix Clone](https://github.com/asiya-ahmed-ibrahim/Movie-Website-Clone)
 Streaming platform layout with header, banner, movie rows, and API integration
 
-### 🔬 [Heat Engine Efficiency Simulator](https://github.com/asiya-ahmed-ibrahim/Physics_project1_simulation)
-Interactive physics simulation for temperature and efficiency calculations
+### 💼 [Evangadi Portfolio Project](https://github.com/asiya-ahmed-ibrahim/My_portfolio_project_Evangadi)
+A responsive portfolio project built with HTML, CSS, and JavaScript
 
 ### 💼 [Portfolio](https://github.com/asiya-ahmed-ibrahim/Portfolio)
 Personal portfolio showcasing projects, skills, and contact information
 
+### 🔬 [Heat Engine Efficiency Simulator](https://github.com/asiya-ahmed-ibrahim/Physics_project1_simulation)
+Interactive physics simulation for temperature and efficiency calculations
+
 ### 🏥 [Organ Donation System](https://github.com/asiya-ahmed-ibrahim/OrganDonationSystem)
 Full-stack application for managing organ donation requests
+
+### 🌐 [.is-a.dev Subdomain Registry](https://github.com/asiya-ahmed-ibrahim/register)
+A fork of the is-a.dev subdomain registry project
 
 ## 📊 GitHub Stats
 
@@ -59,4 +70,4 @@ If you find my projects helpful, please consider:
 
 **"Code is poetry written in logic"** ✨
 
-*Last updated: June 2026*
+*Last updated: November 2026*
